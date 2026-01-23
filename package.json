@@ -1,0 +1,20 @@
+{
+  "name": "fit-creation",
+  "version": "1.0.0",
+  "description": "Create Garmin FIT files for training workouts using JavaScript",
+  "main": "fitFileGenerator.js",
+  "type": "module",
+  "scripts": {
+    "start": "node fitFileGenerator.js",
+    "create-workout": "node fitFileGenerator.js",
+    "create-activity": "node activityFileGenerator.js",
+    "create-examples": "node advancedExamples.js",
+    "all": "npm run create-workout && npm run create-activity && npm run create-examples"
+  },
+  "keywords": ["garmin", "fit", "fitness", "training"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "fit-file-parser": "^1.2.6"
+  }
+}
